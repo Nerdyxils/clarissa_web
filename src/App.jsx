@@ -405,7 +405,11 @@ function App() {
           </div>
         </div>
         <p className="footer-bottom">
-          © 2026 Clarissa Arokodare · Zeeoefem Ltd. All rights reserved.
+          © 2026 Clarissa Arokodare · Zeeoefem Ltd. All rights reserved. · Built
+          by{' '}
+          <a href="https://brandgoto.com/" className="footer-credit">
+            BrandGoto
+          </a>
         </p>
       </footer>
     </div>
